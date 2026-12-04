@@ -1,6 +1,6 @@
 cask "thoughts" do
-  version "1.1.0"
-  sha256 "3db4b564df09acd33e70febcfea13bd301bdd01092066bef5b764a3a0d6fa27c"
+  version "1.1.1"
+  sha256 "103396f08fa5ac260707f62cd71eef482032e0c32902c69d00afe88c91a2f3db"
 
   url "https://github.com/HlaKarki/thoughts/releases/download/v#{version}/Thoughts-#{version}.zip"
   name "Thoughts"
